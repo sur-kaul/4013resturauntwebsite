@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kitchen Menu | GL Dining</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar is-dark" role="navigation" aria-label="main navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item has-text-weight-bold is-size-4" href="index.html">GL Dining</a>
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbar">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <div id="mainNavbar" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">GL Dining</a>
+          <a class="navbar-item is-active" href="kitchen.html">Kitchen</a>
+          <a class="navbar-item" href="bar.html">Bar</a>
+          <a class="navbar-item" href="application.html">Application</a>
+          <a class="navbar-item" href="faq.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="hero is-light">
+    <div class="hero-body has-text-centered">
+      <p class="title is-2">Kitchen Menu</p>
+      <p class="subtitle is-5">The Library Bar &amp; Grill — Est. 1920</p>
+    </div>
+  </section>
+
+  <!-- MENU CONTENT -->
+  <section class="section">
+    <div class="container">
+
+      <!-- CATEGORY 1: APPETIZERS -->
+      <div class="box mb-6">
+        <h2 class="title is-3 mb-4">Appetizers</h2>
+
+        <!-- General Appetizers -->
+        <div class="table-container mb-5">
+          <table class="table is-fullwidth is-striped is-hoverable">
+            <thead>
+              <tr>
+                <th style="width: 28%;">Item</th>
+                <th style="width: 54%;">Description</th>
+                <th class="has-text-right" style="width: 18%;">Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>House made Salsa</strong></td>
+                <td>Served with chips</td>
+                <td class="has-text-right">$4.95</td>
+              </tr>
+              <tr>
+                <td><strong>Made-to-order Guacamole</strong></td>
+                <td>Served with chips &amp; salsa</td>
+                <td class="has-text-right">$9.95</td>
+              </tr>
+              <tr>
+                <td><strong>Spinach Queso Dip</strong></td>
+                <td>Served with chips &amp; salsa</td>
+                <td class="has-text-right">$10.95</td>
+              </tr>
+              <tr>
+                <td><strong>Roasted Garlic Hummus</strong></td>
+                <td>Served with toast points &amp; carrots</td>
+                <td class="has-text-right">$8.95</td>
+              </tr>
+              <tr>
+                <td><strong>Sourdough Pretzel</strong></td>
+                <td>Served with your choice of IPA mustard, beer cheese, or ranch</td>
+                <td class="has-text-right">One: $5.95<br>Two: $10.95</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Subcategories: Nachos & Quesadillas -->
+        <div class="columns">
+          <!-- Nachos -->
+          <div class="column is-6">
+            <h3 class="title is-4 mb-1">Nachos</h3>
+            <p class="is-italic has-text-grey mb-3">Served with pico de gallo &amp; salsa</p>
+            <div class="table-container">
+              <table class="table is-fullwidth is-striped is-hoverable">
+                <thead>
+                  <tr>
+                    <th>Style</th>
+                    <th class="has-text-right">Full</th>
+                    <th class="has-text-right">&frac12; Order</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Cheese only</strong></td>
+                    <td class="has-text-right">$9.95</td>
+                    <td class="has-text-right">$5.50</td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong>Veggie</strong><br>
+                      <span class="is-size-7 has-text-grey-dark">Green pepper, onion, mushrooms, tomatoes, &amp; black olives</span>
+                    </td>
+                    <td class="has-text-right">$11.95</td>
+                    <td class="has-text-right">$6.95</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Chicken</strong></td>
+                    <td class="has-text-right">$13.95</td>
+                    <td class="has-text-right">$7.95</td>
+                  </tr>
+                  <tr>
+                    <td><strong>House-smoked Pulled Pork</strong></td>
+                    <td class="has-text-right">$12.95</td>
+                    <td class="has-text-right">$7.50</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Homemade Pot Roast</strong></td>
+                    <td class="has-text-right">$13.95</td>
+                    <td class="has-text-right">$7.95</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Quesadillas -->
+          <div class="column is-6">
+            <h3 class="title is-4 mb-1">Quesadillas</h3>
+            <p class="is-italic has-text-grey mb-3">Served with salsa</p>
+            <div class="table-container">
+              <table class="table is-fullwidth is-striped is-hoverable">
+                <thead>
+                  <tr>
+                    <th style="width: 32%;">Style</th>
+                    <th style="width: 50%;">Ingredients</th>
+                    <th class="has-text-right" style="width: 18%;">Price</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Veggie</strong></td>
+                    <td>Cheese, green peppers, red onions, black olives, mushrooms, &amp; tomatoes</td>
+                    <td class="has-text-right">$10.95</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Chicken</strong></td>
+                    <td>Chicken, cheese, green peppers, red onions, &amp; tomatoes</td>
+                    <td class="has-text-right">$12.95</td>
+                  </tr>
+                  <tr>
+                    <td><strong>House-smoked Pulled Pork</strong></td>
+                    <td>Pulled pork, cheese, green peppers, red onions, &amp; tomatoes</td>
+                    <td class="has-text-right">$12.95</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Homemade Pot Roast</strong></td>
+                    <td>Roast, cheese, green peppers, red onions, &amp; tomatoes</td>
+                    <td class="has-text-right">$12.95</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CATEGORY 2: SALADS & SOUPS -->
+      <div class="box mb-6">
+        <h2 class="title is-3 mb-1">Salads &amp; Soups</h2>
+        <p class="is-italic has-text-grey mb-4">Salad dressings: ranch, honey mustard, Italian, balsamic &amp; oil, or raspberry vinaigrette</p>
+        <div class="table-container">
+          <table class="table is-fullwidth is-striped is-hoverable">
+            <thead>
+              <tr>
+                <th style="width: 28%;">Item</th>
+                <th style="width: 57%;">Description</th>
+                <th class="has-text-right" style="width: 15%;">Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Library Salad</strong></td>
+                <td>Greens, cheese, tomatoes, &amp; mushrooms <em>(Add blackened chicken for $4)</em></td>
+                <td class="has-text-right">$10.95</td>
+              </tr>
+              <tr>
+                <td><strong>Dinner Salad</strong></td>
+                <td>Greens, cheese, tomatoes, &amp; mushrooms</td>
+                <td class="has-text-right">$5.95</td>
+              </tr>
+              <tr>
+                <td><strong>Pot Roast in a Bread Bowl</strong></td>
+                <td>Chunks of roast, gravy, green beans, corn, &amp; carrots simmering in our baked sour-dough bowl</td>
+                <td class="has-text-right">$11.95</td>
+              </tr>
+              <tr>
+                <td><strong>Soup in a Bread Bowl</strong></td>
+                <td>Ask your server what we have today</td>
+                <td class="has-text-right">$10.95</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- CATEGORY 3: BURGERS & SAMMIES -->
+      <div class="box mb-6">
+        <h2 class="title is-3 mb-1">Burgers &amp; Sammies</h2>
+        <p class="is-italic has-text-grey mb-4">All sandwiches and burgers come with pickle spear, potato chips, and appropriate fixins</p>
+        <div class="table-container">
+          <table class="table is-fullwidth is-striped is-hoverable">
+            <thead>
+              <tr>
+                <th style="width: 28%;">Item</th>
+                <th style="width: 57%;">Description</th>
+                <th class="has-text-right" style="width: 15%;">Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Short Rib Grilled Cheese</strong></td>
+                <td>Monterrey, cheddar, caramelized onion, arugula</td>
+                <td class="has-text-right">$13.95</td>
+              </tr>
+              <tr>
+                <td><strong>Parmesan Buttered Grilled Cheese</strong></td>
+                <td>Monterrey &amp; cheddar</td>
+                <td class="has-text-right">$10.95</td>
+              </tr>
+              <tr>
+                <td><strong>Mushroom Grilled Cheese</strong></td>
+                <td>Wild mushroom &amp; arugula</td>
+                <td class="has-text-right">$11.95</td>
+              </tr>
+              <tr>
+                <td><strong>Library Cheeseburger</strong></td>
+                <td>Angus beef, cheddar cheese, &amp; all the proper veggies</td>
+                <td class="has-text-right">$11.95</td>
+              </tr>
+              <tr>
+                <td><strong>The Onion Cheeseburger</strong></td>
+                <td>Angus beef, American cheese, &amp; caramelized onion</td>
+                <td class="has-text-right">$11.95</td>
+              </tr>
+              <tr>
+                <td><strong>Mushroom Swiss Burger</strong></td>
+                <td>The Swiss deserve no credit for this one</td>
+                <td class="has-text-right">$12.95</td>
+              </tr>
+              <tr>
+                <td><strong>Pot Roast Sliders</strong></td>
+                <td>Topped with truffle oil mashed new potatoes &amp; onion tanglers <strong>**Does not come with chips or pickle**</strong></td>
+                <td class="has-text-right">$12.95</td>
+              </tr>
+              <tr>
+                <td><strong>House Smoked Pulled Pork Sandwich</strong></td>
+                <td>Topped with slaw, pickled red onion, &amp; BBQ Sauce</td>
+                <td class="has-text-right">$10.95</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- CATEGORY 4: PIZZAS -->
+      <div class="box mb-6">
+        <h2 class="title is-3 mb-1">Pizzas</h2>
+        <p class="is-italic has-text-grey mb-4">10" pizzas with the freshest ingredients on a hand-rolled dough seasoned with olive oil, fresh herbs, &amp; cornmeal</p>
+        <div class="table-container">
+          <table class="table is-fullwidth is-striped is-hoverable">
+            <thead>
+              <tr>
+                <th style="width: 28%;">Pizza</th>
+                <th style="width: 57%;">Toppings</th>
+                <th class="has-text-right" style="width: 15%;">Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Four Cheese</strong></td>
+                <td>Blended romano, parmesan, mozzarella, &amp; provolone</td>
+                <td class="has-text-right">$11.95</td>
+              </tr>
+              <tr>
+                <td><strong>Tomato, Basil, &amp; Garlic</strong></td>
+                <td>Ripe red tomatoes over fresh cut basil &amp; house-roasted garlic</td>
+                <td class="has-text-right">$11.95</td>
+              </tr>
+              <tr>
+                <td><strong>Veggie Pie</strong></td>
+                <td>Black olives, red onions, mushrooms, tomatoes, &amp; green peppers</td>
+                <td class="has-text-right">$11.95</td>
+              </tr>
+              <tr>
+                <td><strong>Pepperoni</strong></td>
+                <td>Generous amounts of thinly-sliced, spicy pepperoni</td>
+                <td class="has-text-right">$12.95</td>
+              </tr>
+              <tr>
+                <td><strong>Italian Sausage</strong></td>
+                <td>A hearty helping of chunky, crumbled sausage</td>
+                <td class="has-text-right">$12.95</td>
+              </tr>
+              <tr>
+                <td><strong>Combo Pizza</strong></td>
+                <td>Take the Veggie Pie &amp; add Italian Sausage &amp; Pepperoni</td>
+                <td class="has-text-right">$13.95</td>
+              </tr>
+              <tr>
+                <td><strong>BBQ Chicken</strong></td>
+                <td>A tangy blend of chicken, bacon, cilantro, &amp; BBQ sauce</td>
+                <td class="has-text-right">$13.95</td>
+              </tr>
+              <tr>
+                <td><strong>Chicken Alfredo</strong></td>
+                <td>Blackened chicken, mushrooms &amp; a very creamy alfredo sauce</td>
+                <td class="has-text-right">$13.95</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- CATEGORY 5: SWEETS -->
+      <div class="box">
+        <h2 class="title is-3 mb-4">Sweets</h2>
+        <div class="table-container">
+          <table class="table is-fullwidth is-striped is-hoverable">
+            <thead>
+              <tr>
+                <th style="width: 28%;">Dessert</th>
+                <th style="width: 57%;">Description</th>
+                <th class="has-text-right" style="width: 15%;">Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>La Baguette's Chocolate Delight</strong></td>
+                <td>A la mode</td>
+                <td class="has-text-right">$6.95</td>
+              </tr>
+              <tr>
+                <td><strong>Salted Caramel Pretzel</strong></td>
+                <td>Chocolate or hot caramel sauce</td>
+                <td class="has-text-right">$5.95</td>
+              </tr>
+              <tr>
+                <td><strong>Eli's New York Style Cheesecake</strong></td>
+                <td>Strawberry sauce</td>
+                <td class="has-text-right">$5.95</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer has-background-dark has-text-light py-5">
+    <div class="content has-text-centered">
+      <p>&copy; 2026 GL Dining — The Library. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+      $navbarBurgers.forEach(el => {
+        el.addEventListener('click', () => {
+          const target = el.dataset.target;
+          const $target = document.getElementById(target);
+          el.classList.toggle('is-active');
+          $target.classList.toggle('is-active');
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

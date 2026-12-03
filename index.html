@@ -1,16 +1,194 @@
-<!doctype html>
-<html lang="<!-- figma:lang -->">
-  <head>
-    <!-- figma:head-start -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title><!-- figma:title --></title>
-    <!-- figma:head-end -->
-  </head>
-  <body>
-    <!-- figma:body-start -->
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-    <!-- figma:body-end -->
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GL Dining | The Library</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <style>
+    .slide { display: none; }
+    .slide.is-active { display: block; animation: fade 0.6s; }
+    .slide img { width: 100%; height: 480px; object-fit: cover; border-radius: 8px; }
+    @keyframes fade { from { opacity: 0.4; } to { opacity: 1; } }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar is-dark" role="navigation" aria-label="main navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item has-text-weight-bold is-size-4" href="index.html">
+          GL Dining
+        </a>
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbar">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <div id="mainNavbar" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item is-active" href="index.html">GL Dining</a>
+          <a class="navbar-item" href="kitchen.html">Kitchen</a>
+          <a class="navbar-item" href="bar.html">Bar</a>
+          <a class="navbar-item" href="application.html">Application</a>
+          <a class="navbar-item" href="faq.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SLIDESHOW SECTION -->
+  <section class="section pb-4">
+    <div class="container">
+      <div class="box p-2 has-background-dark">
+        <!-- Slide 1 -->
+        <div class="slide is-active">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80" alt="The Library Dining Room">
+        </div>
+        <!-- Slide 2 -->
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=80" alt="The Library Bar">
+        </div>
+        <!-- Slide 3 -->
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80" alt="Signature Dish">
+        </div>
+
+        <!-- Slideshow Controls -->
+        <div class="buttons is-centered mt-3 mb-1">
+          <button class="button is-small is-light" onclick="changeSlide(-1)">&#10094; Previous</button>
+          <button class="button is-small is-light" onclick="changeSlide(1)">Next &#10095;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESTAURANT DESCRIPTION & MENU BUTTONS -->
+  <section class="section">
+    <div class="container has-text-centered">
+      <h1 class="title is-2">The Library</h1>
+      <p class="subtitle is-5 has-text-grey">GL Dining</p>
+      
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <p class="is-size-5 mb-5">
+            Established in 1920’s, in a building that was once a home, then a dining hall for a fraternity, The Library Bar & Grill is an English-style meeting house in Norman, OK.<br>
+            Before it became The Library, it must be mentioned that for many years it was called Pinks, and the stories many of the locals tell of Pinks make it worth remembering.<br>
+            Finally however, The Library did come full circle and it was so re-named in 1997. We have been here ever since providing a friendly neighborhood pub for Norman’s fine citizens.
+          </p>
+          <div class="buttons is-centered are-medium">
+            <a href="kitchen.html" class="button is-dark">Kitchen Menu</a>
+            <a href="bar.html" class="button is-dark">Bar Menu</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- HOURS OF OPERATION & LOCATION -->
+  <section class="section">
+    <div class="container">
+      <div class="columns is-vcentered">
+        <!-- Hours & Address -->
+        <div class="column is-5">
+          <div class="box">
+            <h2 class="title is-4">Hours &amp; Location</h2>
+            <p class="mb-4">
+              <strong>Address:</strong><br>
+              607 W Boyd St<br>
+              Norman, OK 73069
+            </p>
+            <p class="mb-4">
+              <strong>Phone:</strong><br>
+              (405) 360-4258
+            </p>
+            <table class="table is-fullwidth is-striped">
+              <tbody>
+                <tr>
+                  <td><strong>Monday – Thursday</strong></td>
+                  <td>11:00 AM – 12:00 PM</td>
+                </tr>
+                <tr>
+                  <td><strong>Friday</strong></td>
+                  <td>11:00 AM – 2:00 AM</td>
+                </tr>
+                <tr>
+                  <td><strong>Saturday</strong></td>
+                  <td>10:00 AM – 2:00 AM</td>
+                </tr>
+                <tr>
+                  <td><strong>Sunday</strong></td>
+                  <td>10:00 AM – 12:00 PM</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div class="column is-7">
+          <div class="box p-2">
+            <!-- Replace the 'src' URL below with your exact Google Maps Embed link -->
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3259.805032139986!2d-97.45193522423318!3d35.21132507274277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87b269ce0346bcd9%3A0xe9e49081a0564d36!2sLibrary%20Bar%20%26%20Grill!5e0!3m2!1sen!2sus!4v1796335570684!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" 
+              width="100%" 
+              height="350" 
+              style="border:0; border-radius: 6px;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer has-background-dark has-text-light py-5">
+    <div class="content has-text-centered">
+      <p>&copy; 2026 GL Dining — The Library. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS FOR NAVBAR & SLIDESHOW -->
+  <script>
+    // Mobile Navbar Toggle
+    document.addEventListener('DOMContentLoaded', () => {
+      const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+      $navbarBurgers.forEach(el => {
+        el.addEventListener('click', () => {
+          const target = el.dataset.target;
+          const $target = document.getElementById(target);
+          el.classList.toggle('is-active');
+          $target.classList.toggle('is-active');
+        });
+      });
+    });
+
+    // Slideshow Logic
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+      slides.forEach(slide => slide.classList.remove('is-active'));
+      currentSlide = (index + slides.length) % slides.length;
+      slides[currentSlide].classList.add('is-active');
+    }
+
+    function changeSlide(step) {
+      showSlide(currentSlide + step);
+    }
+
+    // Auto-advance every 5 seconds
+    setInterval(() => changeSlide(1), 5000);
+  </script>
+
+</body>
 </html>
