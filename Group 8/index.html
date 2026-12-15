@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GL Dining | The Library</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar is-dark has-background-primary-dark" role="navigation" aria-label="main navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item has-text-weight-bold is-size-4" href="index.html">
+          GL Dining
+        </a>
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbar">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <div id="mainNavbar" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">Home</a>
+          <a class="navbar-item" href="kitchen.html">Kitchen</a>
+          <a class="navbar-item" href="bar.html">Bar</a>
+          <a class="navbar-item" href="application.html">Application</a>
+          <a class="navbar-item" href="faq.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- FULL-WIDTH HERO SLIDESHOW WITH OVERLAID LOGOS & TEXT -->
+  <section class="hero-slideshow">
+    <!-- Slide 1 -->
+    <div class="slide is-active">
+      <img src="slide1.JPG" alt="The Library Dining Room">
+    </div>
+    <!-- Slide 2 -->
+    <div class="slide">
+      <img src="slide2.jpg" alt="The Library Bar">
+    </div>
+    <!-- Slide 3 -->
+    <div class="slide">
+      <img src="slide3.jpg" alt="Signature Dish">
+    </div>
+
+    <!-- Dark Gradient Overlay -->
+    <div class="hero-gradient"></div>
+
+    <!-- Bottom-Left Overlaid Content -->
+    <div class="hero-overlay-content">
+      <div class="container px-4">
+        <h1 class="hero-title">The Library</h1>
+
+        <p class="hero-description">
+          Established in 1920’s, in a building that was once a home, then a dining hall for a fraternity, The Library Bar & Grill is an English-style meeting house in Norman, OK.<br><br>
+          Before it became The Library, it must be mentioned that for many years it was called Pinks, and the stories many of the locals tell of Pinks make it worth remembering.<br><br>
+          Finally however, The Library did come full circle and it was so re-named in 1997. We have been here ever since providing a friendly neighborhood pub for Norman’s fine citizens.
+        </p>
+
+        <div class="buttons">
+          <a href="kitchen.html" class="button btn-pill-outline">Kitchen Menu</a>
+          <a href="bar.html" class="button btn-pill-outline">Bar Menu</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slideshow Controls -->
+    <div class="slide-controls">
+      <button class="slide-btn" onclick="changeSlide(-1)" aria-label="Previous Slide">&#10094;</button>
+      <button class="slide-btn" onclick="changeSlide(1)" aria-label="Next Slide">&#10095;</button>
+    </div>
+  </section>
+
+<!-- REVIEWS SECTION HTML (Place where you want it on index.html) -->
+<section class="reviews-section" aria-label="Customer Reviews">
+  <div class="reviews-inner">
+    <h2 class="reviews-heading">Reviews</h2>
+
+    <div class="review-carousel-row">
+      <!-- Left Arrow -->
+      <button class="review-arrow" onclick="changeReview(-1)" aria-label="Previous Review">&#10094;</button>
+
+      <!-- Opening Quote Mark -->
+      <span class="quote-mark open-quote" aria-hidden="true">&ldquo;</span>
+
+      <!-- Slides Container -->
+      <div class="review-text-wrapper">
+        <!-- Review 1 -->
+        <div class="review-slide is-active">
+          <p class="review-author">Sarah M.: <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <p class="review-quote-text">
+            Hands down the best neighborhood pub in Norman! The historic atmosphere feels straight out of an English meeting house, the drinks are poured right, and the kitchen never disappoints. Will definitely be back again.
+          </p>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-slide">
+          <p class="review-author">Marcus T.: <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <p class="review-quote-text">
+            Great burgers, cold beer, and an unbeatable patio on Boyd Street. Service was attentive without ever feeling rushed—easily our go-to spot before and after game days.
+          </p>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-slide">
+          <p class="review-author">Elena R.: <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <p class="review-quote-text">
+            Cozy wood-paneled charm with a menu that hits every craving. You can tell why locals have loved this place for decades. Highly recommend grabbing dinner and a cocktail here.
+          </p>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="review-slide">
+          <p class="review-author">David K.: <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <p class="review-quote-text">
+            Friendly bartenders, generous portions, and a relaxed vibe where you can actually hear your friends talk. A true Norman institution that lives up to its reputation.
+          </p>
+        </div>
+
+        <!-- Review 5 -->
+        <div class="review-slide">
+          <p class="review-author">Hannah W.: <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span></p>
+          <p class="review-quote-text">
+            Came in for brunch on Saturday and had an amazing experience. Everything came out hot and fresh, and the staff made us feel right at home from the moment we walked in.
+          </p>
+        </div>
+      </div>
+
+      <!-- Closing Quote Mark -->
+      <span class="quote-mark close-quote" aria-hidden="true">&rdquo;</span>
+
+      <!-- Right Arrow -->
+      <button class="review-arrow" onclick="changeReview(1)" aria-label="Next Review">&#10095;</button>
+    </div>
+
+    <!-- Pagination Dots -->
+    <div class="review-dots" role="tablist" aria-label="Review slides">
+      <button class="review-dot is-active" onclick="goToReview(0)" aria-label="Review 1"></button>
+      <button class="review-dot" onclick="goToReview(1)" aria-label="Review 2"></button>
+      <button class="review-dot" onclick="goToReview(2)" aria-label="Review 3"></button>
+      <button class="review-dot" onclick="goToReview(3)" aria-label="Review 4"></button>
+      <button class="review-dot" onclick="goToReview(4)" aria-label="Review 5"></button>
+    </div>
+
+    <!-- Pause / Play Button -->
+    <button id="reviewPauseBtn" class="review-pause-btn" onclick="toggleReviewAutoplay()" aria-label="Pause slideshow">
+      &#10074;&#10074;
+    </button>
+  </div>
+</section>
+
+<!-- HAPPY HOUR SECTION -->
+<section class="happy-hour-section" aria-label="Happy Hour Specials">
+  <div class="happy-hour-card">
+    <h2 class="happy-hour-title">Happy Hour</h2>
+    <p class="happy-hour-time">3:00 PM &ndash; 6:00 PM</p>
+
+    <div class="happy-hour-deals">
+      <div class="happy-hour-deal-item">
+        <p class="happy-hour-highlight">&frac12; Price Pizzas</p>
+        <p class="happy-hour-subtext">with a beverage purchase</p>
+      </div>
+
+      <div class="happy-hour-deal-item">
+        <p class="happy-hour-highlight">$2 Off Draft Beers</p>
+        <p class="happy-hour-subtext">All draft beers for $2 less than the printed price on the menu</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. REVIEWS CAROUSEL SCRIPT (Add before </body>) -->
+<script>
+  let currentReview = 0;
+  let isReviewPlaying = true;
+  const reviewSlides = document.querySelectorAll('.review-slide');
+  const reviewDots = document.querySelectorAll('.review-dot');
+  const reviewPauseBtn = document.getElementById('reviewPauseBtn');
+
+  function showReview(index) {
+    reviewSlides.forEach(slide => slide.classList.remove('is-active'));
+    reviewDots.forEach(dot => dot.classList.remove('is-active'));
+
+    currentReview = (index + reviewSlides.length) % reviewSlides.length;
+    reviewSlides[currentReview].classList.add('is-active');
+    reviewDots[currentReview].classList.add('is-active');
+  }
+
+  function changeReview(step) {
+    showReview(currentReview + step);
+  }
+
+  function goToReview(index) {
+    showReview(index);
+  }
+
+  let reviewInterval = setInterval(() => changeReview(1), 5000);
+
+  function toggleReviewAutoplay() {
+    if (isReviewPlaying) {
+      clearInterval(reviewInterval);
+      reviewPauseBtn.innerHTML = '&#9654;';
+      reviewPauseBtn.setAttribute('aria-label', 'Play slideshow');
+    } else {
+      reviewInterval = setInterval(() => changeReview(1), 5000);
+      reviewPauseBtn.innerHTML = '&#10074;&#10074;';
+      reviewPauseBtn.setAttribute('aria-label', 'Pause slideshow');
+    }
+    isReviewPlaying = !isReviewPlaying;
+  }
+</script>
+  
+
+<!-- APPLICATION SECTION -->
+<section class="careers-section" aria-label="Join Our Team">
+  <div class="careers-inner">
+    <h2 class="careers-heading">Apply to Join Our Team</h2>
+    <p class="careers-text">
+      Love great food, cold drinks, and a welcoming neighborhood atmosphere? Come work with us at The Library in Norman.
+    </p>
+    <a href="application.html" class="careers-btn">Apply Now</a>
+  </div>
+</section>
+
+
+  <!-- HOURS OF OPERATION & LOCATION -->
+  <section class="section">
+    <div class="container">
+      <div class="columns is-vcentered">
+        <!-- Hours & Address -->
+        <div class="column is-5">
+          <div class="box is-dark has-background-primary-dark has-text-white">
+            <h2 class="title is-4 has-text-white">Hours &amp; Location</h2>
+            <p class="mb-4">
+              <strong class="has-text-white">Address:</strong><br>
+              607 W Boyd St<br>
+              Norman, OK 73069
+            </p>
+            <p class="mb-4">
+              <strong class="has-text-white">Phone:</strong><br>
+              (405) 360-4258
+            </p>
+            <table class="table is-fullwidth has-background-primary-dark has-text-white">
+              <tbody>
+                <tr>
+                  <td><strong class="has-text-white">Monday – Thursday</strong></td>
+                  <td class="has-text-white">11:00 AM – 12:00 PM</td>
+                </tr>
+                <tr>
+                  <td><strong class="has-text-white">Friday</strong></td>
+                  <td class="has-text-white">11:00 AM – 2:00 AM</td>
+                </tr>
+                <tr>
+                  <td><strong class="has-text-white">Saturday</strong></td>
+                  <td class="has-text-white">10:00 AM – 2:00 AM</td>
+                </tr>
+                <tr>
+                  <td><strong class="has-text-white">Sunday</strong></td>
+                  <td class="has-text-white">10:00 AM – 12:00 PM</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div class="column is-7">
+          <div class="box p-2 is-dark has-background-primary-dark">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3259.805032139986!2d-97.45193522423318!3d35.21132507274277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87b269ce0346bcd9%3A0xe9e49081a0564d36!2sLibrary%20Bar%20%26%20Grill!5e0!3m2!1sen!2sus!4v1796335570684!5m2!1sen!2sus"
+              width="100%" 
+              height="400" 
+              style="border:0; border-radius: 6px; display: block;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- FOOTER -->
+  <footer class="footer has-background-primary-dark has-text-white py-4">
+    <div class="container">
+      <div class="columns is-vcentered">
+        <div class="column is-6 has-text-centered has-text-left-tablet">
+          <img src="Library_Logo.png" alt="The Library Bar & Grill Logo" style="height: 45px; width: auto; max-width: none;">
+          <img src="GL_Logo.png" alt="The Library Bar & Grill Logo" style="height: 35px; width: auto; max-width: none;">
+
+        </div>
+        <div class="column is-6 has-text-centered has-text-right-tablet">
+          <p class="mb-0">&copy; 2026 GL Dining — The Library. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS FOR NAVBAR & SLIDESHOW -->
+  <script>
+    // Mobile Navbar Toggle
+    document.addEventListener('DOMContentLoaded', () => {
+      const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+      $navbarBurgers.forEach(el => {
+        el.addEventListener('click', () => {
+          const target = el.dataset.target;
+          const $target = document.getElementById(target);
+          el.classList.toggle('is-active');
+          $target.classList.toggle('is-active');
+        });
+      });
+    });
+
+    // Slideshow Logic
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function showSlide(index) {
+      slides.forEach(slide => slide.classList.remove('is-active'));
+      currentSlide = (index + slides.length) % slides.length;
+      slides[currentSlide].classList.add('is-active');
+    }
+
+    function changeSlide(step) {
+      showSlide(currentSlide + step);
+    }
+
+    // Auto-advance every 5 seconds
+    setInterval(() => changeSlide(1), 5000);
+  </script>
+
+</body>
+</html>

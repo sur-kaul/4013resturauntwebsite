@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ | GL Dining</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar is-dark has-background-primary-dark" role="navigation" aria-label="main navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item has-text-weight-bold is-size-4" href="index.html">
+          GL Dining
+        </a>
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="mainNavbar">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <div id="mainNavbar" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">Home</a>
+          <a class="navbar-item" href="kitchen.html">Kitchen</a>
+          <a class="navbar-item" href="bar.html">Bar</a>
+          <a class="navbar-item" href="application.html">Application</a>
+          <a class="navbar-item" href="faq.html">FAQ</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <section class="hero has-background-primary-dark">
+    <div class="hero-body has-text-centered">
+      <p class="title is-2 has-text-white">Frequently Asked Questions</p>
+      <p class="subtitle is-5" style="color: #dfb860;">Everything you need to know before visiting The Library</p>
+    </div>
+  </section>
+
+  <!-- FAQ LIST -->
+  <section class="section has-background-primary-dark">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+
+          <!-- Q1 -->
+          <div class="card mb-4 faq-item is-open">
+            <header class="card-header faq-toggle" onclick="toggleFaq(this)">
+              <p class="card-header-title">
+                Do you accept reservations or online orders?
+              </p>
+              <button class="card-header-icon" aria-label="more options">
+                <span class="icon">&#9662;</span>
+              </button>
+            </header>
+            <div class="card-content faq-answer">
+              <div class="content">
+                No, we are a first-come, first-serve restaurant, with only dine-in options.
+              </div>
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="card mb-4 faq-item is-open">
+            <header class="card-header faq-toggle" onclick="toggleFaq(this)">
+              <p class="card-header-title">
+                Do you allow animals inside or outside?
+              </p>
+              <button class="card-header-icon" aria-label="more options">
+                <span class="icon">&#9662;</span>
+              </button>
+            </header>
+            <div class="card-content faq-answer">
+              <div class="content">
+                No, we ask that any animals are not inside or outside the property.
+              </div>
+            </div>
+          </div>
+
+          <div class="card mb-4 faq-item is-open">
+            <header class="card-header faq-toggle" onclick="toggleFaq(this)">
+              <p class="card-header-title">
+                [Insert Question 2 Here]
+              </p>
+              <button class="card-header-icon" aria-label="more options">
+                <span class="icon">&#9662;</span>
+              </button>
+            </header>
+            <div class="card-content faq-answer">
+              <div class="content">
+                [Insert Answer 2 Here]
+              </div>
+            </div>
+          </div>
+
+
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- FOOTER -->
+  <footer class="footer has-background-primary-dark has-text-white py-4">
+    <div class="container">
+      <div class="columns is-vcentered">
+        <div class="column is-6 has-text-centered has-text-left-tablet">
+          <img src="Library_Logo.png" alt="The Library Bar & Grill Logo" style="height: 45px; width: auto; max-width: none;">
+          <img src="GL_Logo.png" alt="The Library Bar & Grill Logo" style="height: 35px; width: auto; max-width: none;">
+
+        </div>
+        <div class="column is-6 has-text-centered has-text-right-tablet">
+          <p class="mb-0">&copy; 2026 GL Dining — The Library. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Navbar Toggle
+    document.addEventListener('DOMContentLoaded', () => {
+      const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+      $navbarBurgers.forEach(el => {
+        el.addEventListener('click', () => {
+          const target = el.dataset.target;
+          const $target = document.getElementById(target);
+          el.classList.toggle('is-active');
+          $target.classList.toggle('is-active');
+        });
+      });
+    });
+
+    // FAQ Accordion Toggle
+    function toggleFaq(headerElement) {
+      const card = headerElement.parentElement;
+      card.classList.toggle('is-open');
+    }
+  </script>
+
+</body>
+</html>
